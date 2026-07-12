@@ -1,0 +1,11 @@
+<data>
+  <xpath expr="/form/sheet/group/group/field[@name='currency_id']" position="after">
+    <field name="x_studio_direccion_de_recoleccion" domain="[(&quot;parent_id&quot;, &quot;in&quot;, [])]"/>
+  </xpath>
+  <xpath expr="/form//field[@name='partner_id']" position="attributes">
+    <attribute name="domain">[]</attribute>
+  </xpath>
+  <xpath expr="/form/sheet/notebook/page[@name='products']/field[@name='order_line']/list//field[@name='product_id']" position="attributes">
+    <attribute name="options">{"no_create":true}</attribute>
+  </xpath>
+</data>
