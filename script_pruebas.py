@@ -1,10 +1,14 @@
 import xmlrpc.client
 import re
+import os
+from dotenv import load_dotenv
 
-url = "https://alfaprom8dejulio.odoo.com"
-db = "alfaprom8dejulio"
-username = "norma@financa.mx"
-api_key = "a334913554aab7a87f585e32f8541a2c030373a1"
+load_dotenv()
+
+url      = os.getenv("url")
+db       = os.getenv("db")
+username = os.getenv("username")
+api_key  = os.getenv("api_key")
 
 common = xmlrpc.client.ServerProxy(f"{url}/xmlrpc/2/common")
 uid = common.authenticate(db, username, api_key, {})
